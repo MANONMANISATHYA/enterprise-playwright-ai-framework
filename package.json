@@ -32,18 +32,18 @@
   "license": "ISC",
   "type": "commonjs",
   "devDependencies": {
-    "@axe-core/playwright": "^4.14.0",
+    "@axe-core/playwright": "^4.14.1",
     "@eslint/js": "^10.0.1",
-    "@playwright/test": "^1.65.0",
-    "@types/node": "^26.6.6",
-    "eslint": "^10.14.0",
-    "eslint-plugin-playwright": "^2.12.2",
+    "@playwright/test": "^1.66.0",
+    "@types/node": "^26.6.12",
+    "eslint": "^10.17.0",
+    "eslint-plugin-playwright": "^2.12.3",
     "husky": "^9.1.7",
-    "lint-staged": "^17.6.0",
-    "prettier": "^3.10.1",
-    "tsx": "^4.23.15",
+    "lint-staged": "^17.7.0",
+    "prettier": "^3.10.3",
+    "tsx": "^4.23.16",
     "typescript": "^6.0.3",
-    "typescript-eslint": "^8.72.2"
+    "typescript-eslint": "^8.76.0"
   },
   "dependencies": {
     "dotenv": "^18.0.10",
